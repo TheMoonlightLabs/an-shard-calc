@@ -1,0 +1,7 @@
+name = "an-app-shard-calc"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+[[routes]]
+pattern = "app-shard-calc.sorcora.com"
+custom_domain = true
